@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Muskan!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            color: #fff;
+            text-align: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 350px;
+            width: 90%;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .cake {
+            font-size: 60px;
+            margin: 20px 0;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .cake:hover {
+            transform: scale(1.1);
+        }
+        .btn {
+            background: #ff4757;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 71, 87, 0.4);
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #ff6b81;
+        }
+        #message {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffeaa7;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Happy Birthday Muskan! 🎉</h1>
+        <p>May your day be filled with lots of happiness and joy. Tap the cake below to blow the candles! 🎂</p>
+        
+        <div class="cake" onclick="blowCandles()">🎂</div>
+        
+        <button class="btn" onclick="blowCandles()">Click to Wish</button>
+        
+        <div id="message">Make a big wish! ✨ Have an amazing year ahead!</div>
+    </div>
+
+    <script>
+        function blowCandles() {
+            const cake = document.querySelector('.cake');
+            const message = document.getElementById('message');
+            
+            cake.innerHTML = "🍰✨";
+            message.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
